@@ -1,4 +1,6 @@
-# Bocado
+<p align="center">
+  <img src="logo.png" alt="Bocado" width="420">
+</p>
 
 **Descuentos reales en restaurantes, bares y heladerías de Santa Cruz de la Sierra, Bolivia.**
 
